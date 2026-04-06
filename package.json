@@ -1,0 +1,42 @@
+{
+  "name": "@meetdewey/vercel-ai",
+  "version": "0.1.0",
+  "description": "Vercel AI SDK integration for Dewey — retrieval tools and RAG helpers",
+  "license": "MIT",
+  "author": "Dewey <hi@meetdewey.com>",
+  "homepage": "https://meetdewey.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meetdewey/vercel-ai-dewey"
+  },
+  "keywords": ["vercel-ai", "ai-sdk", "dewey", "rag", "retrieval", "llm"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "ai": ">=4.0.0"
+  },
+  "dependencies": {
+    "@meetdewey/typescript-sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ai": "^4.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  }
+}
